@@ -1,0 +1,161 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Yummy</title>
+        <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="CSS/style.css">
+        <link rel="icon" href="images/logo.png" width="16px" height="16px">
+        <script src="https://kit.fontawesome.com/bd735b1809.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div class="website">
+            <nav class="d-flex">
+                <div class="navbarlinks d-flex flex-column justify-content-between py-4 h-100">
+                    <div class="links px-4 py-2">
+                        <p class="one">Search</p>
+                        <p class="two">Categories</p>
+                        <p class="three">Area</p>
+                        <p class="four">Ingredients</p>
+                        <p class="five">Contact Us</p>
+                    </div>
+                    <div class="footer px-4 pb-3">
+                        <div class="icons">
+                            <i class="fa-brands fa-facebook"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <p>Copyright Â© 2019 All Rights
+                            Reserved.</p>
+                    </div>
+                </div>
+                <div class="px-2 py-5 content h-100 d-flex justify-content-between align-items-center flex-column">
+                    <div class="image">
+                        <img src="images/logo.png" class="w-100" alt="">
+                    </div>
+                    <i class="fa-solid open-close-icon fa-2x fa-align-justify navcloseopen"></i>
+                    <div class="links">
+                        <i class="fa-solid fa-globe d-block my-2"></i>
+                        <i class="fa-solid fa-share-nodes"></i>
+                    </div>
+                </div>
+            </nav>
+            <div class="besidenav">
+                <div class="meals p-5">
+                    <div class="container">
+                        <div class="row g-4" id="meals">
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="mealsDetails py-5 d-none">
+                    <div class="container">
+                        <div class="row" id="mealsdetails">
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="mealcategories d-none py-5">
+                    <div class="container">
+                        <div class="row g-4" id="categories">
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="catmeals d-none py-5">
+                    <div class="container">
+                        <div class="row g-4" id="categmeals">
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="areas d-none py-5">
+                    <div class="container">
+                        <div class="row g-3" id="areas">
+                        </div>
+                    </div>
+                </div>
+                <div class="areasmeals d-none py-5">
+                    <div class="container">
+                        <div class="row g-4" id="areasmeals">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="ingrediants text-center d-none py-5">
+                    <div class="container">
+                        <div class="row g-3" id="ingrediants">
+                        </div>
+                    </div>
+                </div>
+                <div class="ingrediantsmeals text-center d-none py-5">
+                    <div class="container">
+                        <div class="row g-3" id="ingrediantsmeals">
+                        </div>
+                    </div>
+                </div>
+                <div class="search d-none py-4">
+                    <div class="container w-75">
+                        <div class="row gx-4">
+                            <div class="col-md-6">
+                                <input type="text" id="mealname" class="form-control fullname" placeholder="Search by name">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="" id="letter" class="form-control firstletter" placeholder="Search by first letter">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container bucket my-5">
+                        <div class="row g-4" id="searchmeals">
+                        </div>
+                    </div>
+                </div>
+                <div class="contactUs d-none w-100 vh-100">
+                    <div class="parent d-flex w-100 h-100 justify-content-center align-items-center">
+                        <div class="container w-75">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" id="name" placeholder="Enter Your Name">
+                                    <div class="alert alert-danger name mt-2 d-none">Special characters and numbers not allowed</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" id="email" placeholder="Enter Your Email">
+                                    <div class="alert alert-danger email mt-2 d-none">Email not valid *exemple@yyy.zzz</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" id="phone" placeholder="Enter Your Phone">
+                                    <div class="alert alert-danger phone mt-2 d-none">Enter valid Phone Number</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="number" class="form-control" id="age" placeholder="Enter Your Age">
+                                    <div class="alert alert-danger age mt-2 d-none">Enter valid age</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="password" class="form-control" id="pass" placeholder="Enter Your Password">
+                                    <div class="alert alert-danger password mt-2 d-none">Enter valid password *Minimum eight characters, at least one letter and one number:*</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="pass" class="form-control" id="repass" placeholder="Repassword">
+                                    <div class="alert alert-danger repass mt-2 d-none">Enter valid repassword</div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="potato d-flex justify-content-center">
+                                        <button class="btn btn-outline-danger disabled">Submit</button>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="alert alert-success mt-2 text-center d-none successfullsubmit">You submitted Successfully</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="loading w-100 vh-100 d-flex justify-content-center align-items-center d-none">
+            <span class="loader"></span>
+        </div>
+        <script src="JS/jquery-3.7.1.min.js"></script>
+        <script src="JS/main.js"></script>
+    </body>
+</html>
